@@ -1,19 +1,35 @@
+# 📘 Assignment: Games in Python
 
-# 🎮 Hangman Game Challenge
+## 🎯 Objective
 
-Build the classic word-guessing game using Python strings, loops, and user input.
+Practice using Python strings, loops, conditionals, and user input by building a playable Hangman word-guessing game.
 
-## � What You'll Build
+## 📝 Tasks
 
-Create a Hangman game where players guess letters to reveal a hidden word before running out of attempts.
+### 🛠️ Build the Hangman Game
 
-**Skills practiced:** String manipulation, loops, conditionals, random selection
+#### Description
+Create a Hangman game that randomly chooses a word and lets the player reveal it one letter at a time. The player should continue guessing until they complete the word or run out of attempts.
 
-## ✅ Must Have's
+#### Requirements
+Completed program should:
 
-Your game must:
-- Randomly select words from a predefined list
-- Accept letter guesses and show current progress (_ _ _ format)
-- Track incorrect guesses remaining
-- End when word is guessed or attempts exhausted
-- Display win/lose messages
+- Store a predefined list of words and randomly select one for each game
+- Accept a single-letter guess from the player
+- Display the current progress using underscores for hidden letters (for example, `_ _ _ _`)
+- Track guessed letters and the number of incorrect attempts remaining
+- End the game when the player guesses the word or exhausts all attempts
+
+### 🛠️ Add Clear Player Feedback
+
+#### Description
+Make the game easy and encouraging to play by showing useful messages throughout the game.
+
+#### Requirements
+Completed program should:
+
+- Show the current word progress after each guess
+- Tell the player how many incorrect attempts remain
+- Display a clear win message when the word is completed
+- Display a clear loss message and reveal the selected word when attempts are exhausted
+- Prompt the player to try another letter when a previous guess is repeated
