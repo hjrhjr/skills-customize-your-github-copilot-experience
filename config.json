@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "python-file-task-list",
+      "title": "Python 文件与任务清单",
+      "description": "通过文件读写、列表处理和函数构建可保存的 Python 任务清单程序",
+      "path": "assignments/python-file-task-list",
+      "dueDate": "2027-01-03",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
